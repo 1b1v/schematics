@@ -1,0 +1,25 @@
+{
+  "version": "2026-12-28-1",
+  "assets": [
+    {
+      "path": "bushpack/bush1.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/bushpack/bush1.schem",
+      "hash": "f4847778ef1ef9d27311f21e94423451"
+    },
+    {
+      "path": "bushpack/bush2.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/bushpack/bush2.schem",
+      "hash": "11470478b32b75fee006b6eb1f0789ec"
+    },
+    {
+      "path": "bushpack/bush3.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/bushpack/bush3.schem",
+      "hash": "c5ffb7119e35440abf45ce6da878175d"
+    },
+    {
+      "path": "bushpack/bush4.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/bushpack/bush4.schem",
+      "hash": "15e9da28da6fa1e07513f1a7ffb6098f"
+    }
+  ]
+}
