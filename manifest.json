@@ -1,6 +1,116 @@
 {
-  "version": "2026-12-31-2",
+  "version": "2026-12-31-3",
   "assets": [
+    {
+      "path": "aqua/reed/medium/reed1.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/aqua/reed/medium/reed1.schem",
+      "hash": "3276cf2a8adea1bf90d069fc73f9774d"
+    },
+    {
+      "path": "aqua/reed/small/reed1.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/aqua/reed/small/reed1.schem",
+      "hash": "1fe7580b259cabfb79ce74ece71f6534"
+    },
+    {
+      "path": "aqua/reed/small/reed2.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/aqua/reed/small/reed2.schem",
+      "hash": "2e5ee876d5696434a0e105b04c0d166f"
+    },
+    {
+      "path": "aqua/reed/small/reed3.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/aqua/reed/small/reed3.schem",
+      "hash": "708ec2e0a69796cbe5ec1123ed7dd6f8"
+    },
+    {
+      "path": "decor/box/large/box1.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/box/large/box1.schem",
+      "hash": "7be674792e4c2afcb198dca0e220f058"
+    },
+    {
+      "path": "decor/box/medium/box1.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/box/medium/box1.schem",
+      "hash": "63a78f499aba06d8524dcf00e760816f"
+    },
+    {
+      "path": "decor/box/medium/box2.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/box/medium/box2.schem",
+      "hash": "f0a0245f23c892a5bf30ad4964eb6014"
+    },
+    {
+      "path": "decor/box/medium/box3.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/box/medium/box3.schem",
+      "hash": "38af43b5c61b0baf40845e5fbcb1e24c"
+    },
+    {
+      "path": "decor/box/small/box1.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/box/small/box1.schem",
+      "hash": "bb1c1dbaf10fd63763e21bedfc431847"
+    },
+    {
+      "path": "decor/box/small/box2.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/box/small/box2.schem",
+      "hash": "e2064cb8450517a99f41b504f8b009fe"
+    },
+    {
+      "path": "decor/box/small/box3.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/box/small/box3.schem",
+      "hash": "8ea9c5eef690c67f0509215328480f68"
+    },
+    {
+      "path": "decor/cart/large/cart1.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/large/cart1.schem",
+      "hash": "1be01aa30793983fc540e7e0ea9f0231"
+    },
+    {
+      "path": "decor/cart/large/cart2.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/large/cart2.schem",
+      "hash": "b607783c290e2fdbd90a90e7e0282538"
+    },
+    {
+      "path": "decor/cart/large/cart3.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/large/cart3.schem",
+      "hash": "20f3521093b973d2902e8840b140d42f"
+    },
+    {
+      "path": "decor/cart/large/cart4.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/large/cart4.schem",
+      "hash": "81b41d0f1e0bbb4d4c44bbf7fabbd118"
+    },
+    {
+      "path": "decor/cart/large/cart5.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/large/cart5.schem",
+      "hash": "cc3ebd2f7d76264edf9fa398d92c819d"
+    },
+    {
+      "path": "decor/cart/large/cart6.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/large/cart6.schem",
+      "hash": "8fffd51aac6ab1702e97fca04cd2e270"
+    },
+    {
+      "path": "decor/cart/small/cart1.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/small/cart1.schem",
+      "hash": "623c83c43b7d8ddf418e5b7d3b65f774"
+    },
+    {
+      "path": "decor/cart/small/cart2.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/small/cart2.schem",
+      "hash": "c40e35a53188346c43abd5224d6ba120"
+    },
+    {
+      "path": "decor/cart/small/cart3.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/small/cart3.schem",
+      "hash": "230ecd1c84243074476e55a51d58067d"
+    },
+    {
+      "path": "decor/cart/small/cart4.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/small/cart4.schem",
+      "hash": "8a37ded3c20ef190da89d13197cec26f"
+    },
+    {
+      "path": "decor/cart/small/cart5.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/small/cart5.schem",
+      "hash": "d352b7c7956dee87602b4900235984cf"
+    },
     {
       "path": "flora/bush/medium/bush1.schem",
       "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/bush/medium/bush1.schem",

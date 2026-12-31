@@ -12,28 +12,49 @@ breaking change — update `manifest.json` and every pattern that uses it.
 
 | Level    | Meaning | Examples |
 |----------|---------|----------|
-| category | Domain: what the asset is | `flora`, `rock`, `water` |
-| type     | Kind of object inside the category | `bush`, `minitree`, `tree`, `stone` |
+| category | Domain / environment the asset belongs to | `flora`, `aqua`, `rock`, `decor` |
+| type     | Kind of object inside the category | `bush`, `minitree`, `tree`, `reed`, `box`, `cart`, `stone` |
 | size     | Relative size **within the type** | `small`, `medium`, `large` |
-| file     | `<type><n>.schem`, sequential from 1 | `bush1.schem`, `minitree2.schem` |
+| file     | `<type><n>.schem`, sequential from 1 | `bush1.schem`, `reed2.schem` |
+
+Categories:
+
+- `flora` — land plants (bushes, trees).
+- `aqua` — everything water: water plants (reeds) and water bodies
+  (rivers, lakes). Water is an environment, so it is a category of its
+  own, not a subfolder of `flora`.
+- `rock` — stones, boulders, cliffs.
+- `decor` — man-made decorations: boxes, carts, furniture, lamps.
 
 Current tree:
 
 ```
+aqua/
+  reed/
+    small/    reed1..reed3
+    medium/   reed1
+decor/
+  box/
+    small/    box1..box3
+    medium/   box1..box3
+    large/    box1
+  cart/
+    small/    cart1..cart5
+    large/    cart1..cart6
 flora/
   bush/
-    small/    bush1..bush4       (was bushpack/)
-    medium/   bush1..bush3       (was bushpackbig/)
+    small/    bush1..bush4
+    medium/   bush1..bush3
   minitree/
-    small/    minitree1..4       (was littletee3/)
-    medium/   minitree1..2       (was littletree2big/)
-  tree/                          (reserved for real, large trees)
+    small/    minitree1..minitree4
+    medium/   minitree1..minitree2
+  tree/                    (reserved for real, large trees)
 rock/
   stone/
-    small/    stone1..stone7     (was littlestone/ + littlestone/normstone/)
+    small/    stone1..stone7
 ```
 
-## Growth forms (flora types)
+## Growth forms (flora)
 
 Three distinct forms, each with its own `small` / `medium` / `large` scale:
 
@@ -49,12 +70,13 @@ as a `medium` tree.
 ## Naming rules
 
 - All lowercase, no separators, no typos (`little`, not `littl`; `tree`, not `tee`).
-- Size scale is `small` / `medium` / `large`. Create the `large` folder only
-  when the first large asset appears.
+- English words only — no transliterated names (`reed`, not `kamishi`).
+- Size scale is `small` / `medium` / `large`. Create a size folder only when
+  the first asset of that size appears.
 - File names repeat the type (`flora/bush/small/bush1.schem`) so a file is
   recognisable without its folder. Numbering restarts in every folder.
-- No `pack`, `big`, `norm`, version numbers, or other prefixes in names —
-  the folder already says it.
+- No `pack`, `big`, `norm`, `little`, version numbers, or other prefixes in
+  names — the folder already says it.
 
 ## Where new assets go
 
@@ -63,13 +85,14 @@ as a `medium` tree.
 - Real, large trees: `flora/tree/<size>/` (create `flora/tree/` when the
   first real tree appears).
 - Other land plants (grass, flowers): `flora/<type>/<size>/`.
-- Water plants (reeds, lily pads, kelp, algae): `flora/aquatic/<size>/`
-  (create `flora/aquatic/` when the first water plant appears).
-- Rivers, lakes, ponds and other water bodies: `water/` (create it when the
-  first water body appears). Water bodies are terrain, not flora, so they
-  do not live under `flora/`.
+- Water plants (reeds, lily pads, kelp): `aqua/<type>/<size>/`
+  (today: `aqua/reed/<size>/`).
+- Water bodies (rivers, lakes, ponds): `aqua/<type>/<size>/` — create the
+  type folder when the first water body appears.
 - Stones, boulders, cliffs: `rock/<type>/<size>/`
   (today: `rock/stone/small/`).
+- Man-made decorations: `decor/<type>/<size>/`
+  (today: `decor/box/<size>/`, `decor/cart/<size>/`).
 
 ## manifest.json
 
