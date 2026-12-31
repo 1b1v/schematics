@@ -40,7 +40,7 @@ decor/
     large/    box1
   cart/
     small/    cart1..cart5
-    large/    cart1..cart6
+    medium/   cart1..cart6
 flora/
   bush/
     small/    bush1..bush4

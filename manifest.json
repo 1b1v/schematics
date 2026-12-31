@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31-3",
+  "version": "2026-12-31-4",
   "assets": [
     {
       "path": "aqua/reed/medium/reed1.schem",
@@ -57,33 +57,33 @@
       "hash": "8ea9c5eef690c67f0509215328480f68"
     },
     {
-      "path": "decor/cart/large/cart1.schem",
-      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/large/cart1.schem",
+      "path": "decor/cart/medium/cart1.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/medium/cart1.schem",
       "hash": "1be01aa30793983fc540e7e0ea9f0231"
     },
     {
-      "path": "decor/cart/large/cart2.schem",
-      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/large/cart2.schem",
+      "path": "decor/cart/medium/cart2.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/medium/cart2.schem",
       "hash": "b607783c290e2fdbd90a90e7e0282538"
     },
     {
-      "path": "decor/cart/large/cart3.schem",
-      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/large/cart3.schem",
+      "path": "decor/cart/medium/cart3.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/medium/cart3.schem",
       "hash": "20f3521093b973d2902e8840b140d42f"
     },
     {
-      "path": "decor/cart/large/cart4.schem",
-      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/large/cart4.schem",
+      "path": "decor/cart/medium/cart4.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/medium/cart4.schem",
       "hash": "81b41d0f1e0bbb4d4c44bbf7fabbd118"
     },
     {
-      "path": "decor/cart/large/cart5.schem",
-      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/large/cart5.schem",
+      "path": "decor/cart/medium/cart5.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/medium/cart5.schem",
       "hash": "cc3ebd2f7d76264edf9fa398d92c819d"
     },
     {
-      "path": "decor/cart/large/cart6.schem",
-      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/large/cart6.schem",
+      "path": "decor/cart/medium/cart6.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/decor/cart/medium/cart6.schem",
       "hash": "8fffd51aac6ab1702e97fca04cd2e270"
     },
     {
