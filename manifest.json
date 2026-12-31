@@ -1,25 +1,105 @@
 {
-  "version": "2026-12-28-1",
+  "version": "2026-12-31-1",
   "assets": [
     {
-      "path": "bushpack/bush1.schem",
-      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/bushpack/bush1.schem",
+      "path": "flora/bush/medium/bush1.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/bush/medium/bush1.schem",
+      "hash": "d1669129f1e92399817e659309dd4d00"
+    },
+    {
+      "path": "flora/bush/medium/bush2.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/bush/medium/bush2.schem",
+      "hash": "4d452d53493cf1931781edf22a8f0114"
+    },
+    {
+      "path": "flora/bush/medium/bush3.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/bush/medium/bush3.schem",
+      "hash": "0b84c2ed4cb2b0b5848c4bbee1e73ede"
+    },
+    {
+      "path": "flora/bush/small/bush1.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/bush/small/bush1.schem",
       "hash": "f4847778ef1ef9d27311f21e94423451"
     },
     {
-      "path": "bushpack/bush2.schem",
-      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/bushpack/bush2.schem",
+      "path": "flora/bush/small/bush2.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/bush/small/bush2.schem",
       "hash": "11470478b32b75fee006b6eb1f0789ec"
     },
     {
-      "path": "bushpack/bush3.schem",
-      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/bushpack/bush3.schem",
+      "path": "flora/bush/small/bush3.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/bush/small/bush3.schem",
       "hash": "c5ffb7119e35440abf45ce6da878175d"
     },
     {
-      "path": "bushpack/bush4.schem",
-      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/bushpack/bush4.schem",
+      "path": "flora/bush/small/bush4.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/bush/small/bush4.schem",
       "hash": "15e9da28da6fa1e07513f1a7ffb6098f"
+    },
+    {
+      "path": "flora/tree/medium/tree1.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/tree/medium/tree1.schem",
+      "hash": "484bffe72ff187f7c69c6129d49b7176"
+    },
+    {
+      "path": "flora/tree/medium/tree2.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/tree/medium/tree2.schem",
+      "hash": "9297b48d16595f84fdb45e0f8c0455ff"
+    },
+    {
+      "path": "flora/tree/small/tree1.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/tree/small/tree1.schem",
+      "hash": "417001cb57c9cd8b4c117f708d315edb"
+    },
+    {
+      "path": "flora/tree/small/tree2.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/tree/small/tree2.schem",
+      "hash": "537bbb1c3aa3a9a83501fe69a2d3782f"
+    },
+    {
+      "path": "flora/tree/small/tree3.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/tree/small/tree3.schem",
+      "hash": "1dc72d45845fcbc6075cb5b239090dfe"
+    },
+    {
+      "path": "flora/tree/small/tree4.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/tree/small/tree4.schem",
+      "hash": "60c1afe1bc943a8945ba05bdfd846af8"
+    },
+    {
+      "path": "rock/stone/small/stone1.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/rock/stone/small/stone1.schem",
+      "hash": "22e66b7977c9380917fc302ca78acd1a"
+    },
+    {
+      "path": "rock/stone/small/stone2.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/rock/stone/small/stone2.schem",
+      "hash": "bfbca0d71db0ab41bfbfc35cf414335c"
+    },
+    {
+      "path": "rock/stone/small/stone3.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/rock/stone/small/stone3.schem",
+      "hash": "22b47d3c7aeb76bc403cbf09056d2eb4"
+    },
+    {
+      "path": "rock/stone/small/stone4.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/rock/stone/small/stone4.schem",
+      "hash": "4407d61c409db2b47bff69582b36bb04"
+    },
+    {
+      "path": "rock/stone/small/stone5.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/rock/stone/small/stone5.schem",
+      "hash": "d39177a79b6cb5da9aa17229712d0e6f"
+    },
+    {
+      "path": "rock/stone/small/stone6.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/rock/stone/small/stone6.schem",
+      "hash": "fcaa71128d26dd5eca7fbf9664f5ec3c"
+    },
+    {
+      "path": "rock/stone/small/stone7.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/rock/stone/small/stone7.schem",
+      "hash": "3e9f9226cb12cfba9f46f19f3ed20420"
     }
   ]
 }
