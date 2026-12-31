@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31-1",
+  "version": "2026-12-31-2",
   "assets": [
     {
       "path": "flora/bush/medium/bush1.schem",
@@ -37,33 +37,33 @@
       "hash": "15e9da28da6fa1e07513f1a7ffb6098f"
     },
     {
-      "path": "flora/tree/medium/tree1.schem",
-      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/tree/medium/tree1.schem",
+      "path": "flora/minitree/medium/minitree1.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/minitree/medium/minitree1.schem",
       "hash": "484bffe72ff187f7c69c6129d49b7176"
     },
     {
-      "path": "flora/tree/medium/tree2.schem",
-      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/tree/medium/tree2.schem",
+      "path": "flora/minitree/medium/minitree2.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/minitree/medium/minitree2.schem",
       "hash": "9297b48d16595f84fdb45e0f8c0455ff"
     },
     {
-      "path": "flora/tree/small/tree1.schem",
-      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/tree/small/tree1.schem",
+      "path": "flora/minitree/small/minitree1.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/minitree/small/minitree1.schem",
       "hash": "417001cb57c9cd8b4c117f708d315edb"
     },
     {
-      "path": "flora/tree/small/tree2.schem",
-      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/tree/small/tree2.schem",
+      "path": "flora/minitree/small/minitree2.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/minitree/small/minitree2.schem",
       "hash": "537bbb1c3aa3a9a83501fe69a2d3782f"
     },
     {
-      "path": "flora/tree/small/tree3.schem",
-      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/tree/small/tree3.schem",
+      "path": "flora/minitree/small/minitree3.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/minitree/small/minitree3.schem",
       "hash": "1dc72d45845fcbc6075cb5b239090dfe"
     },
     {
-      "path": "flora/tree/small/tree4.schem",
-      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/tree/small/tree4.schem",
+      "path": "flora/minitree/small/minitree4.schem",
+      "url": "https://raw.githubusercontent.com/1b1v/schematics/main/flora/minitree/small/minitree4.schem",
       "hash": "60c1afe1bc943a8945ba05bdfd846af8"
     },
     {
